@@ -1,0 +1,3 @@
+There's some background fitting code in nhv/bkgroundstudy. The python script FractionFitTest.py should work, barring major changes to naming convention of the histograms. This script ran a study study intendend for use on justrecoil (on y-axis) vs Q2QE (on x-axis) 2D hists. The .json configs are set up to work on HEP01, but will not work with newer v08 changes, so they should be used for reference only. 
+
+More information will be added soon.
